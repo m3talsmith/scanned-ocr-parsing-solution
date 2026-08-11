@@ -1,0 +1,10 @@
+[
+    {"A": "A3e", "B": "3le", "E": true},
+    {"A": "A3e", "B": "Ap1le", "E": true},
+    {"A": "Ap1le", "B": "3le", "E": true},
+    {"A": "a3e", "B": "3le", "E": true},
+    {"A": "A3e", "B": "ap1le", "E": false},
+    {"A": "AppleInc", "B": "Ap1le", "E": false},
+    {"A": "A6e", "B": "Ap1le", "E": false},
+    {"A": "A03e", "B": "Ap1le", "E": false}
+   ]
